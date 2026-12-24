@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Form Container */
+form {
+    background-color: white;
+    width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(13, 71, 161, 0.2);
+}
+
+/* Form Heading */
+h3 {
+    text-align: center;
+    color: #0d47a1;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+    color: #263c5a;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Text Inputs and Textarea */
+input[type="text"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 11px;
+    margin-top: 8px;
+    border: 1px solid #90caf9;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* Input Focus */
+input:focus,
+textarea:focus {
+    border-color: #1565c0;
+    box-shadow: 0 0 6px rgba(21, 101, 192, 0.3);
+}
+
+/* Radio Buttons and Checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #1565c0;
+    cursor: pointer;
+    margin: 10px 5px;
+}
+
+/* Paragraphs */
+p {
+    color: #0d47a1;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+    padding: 11px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Submit Button */
+input[type="submit"] {
+    background-color: #1565c0;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #0d47a1;
+}
+
+/* Reset Button */
+input[type="reset"] {
+    background-color: #bbdefb;
+    color: #0d47a1;
+}
+
+input[type="reset"]:hover {
+    background-color: #90caf9;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    form {
+        width: 100%;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,218 @@
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: gainsboro;
+    min-width: 200px;
+
+}
+
+.dropdown-content a {
+    display: block;
+    padding-bottom: 5px;
+    text-decoration: none;
+    color: black;
+    font-size: 100%;
+    margin: auto;}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    gap: 30px;
+}
+
+.logo11 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.logo11 h1 {
+    font-size: 40px;
+}
+
+.logo11 p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.image {
+    width: 50%;
+}
+
+.image img {
+    width: 100%;
+    height: auto;
+}
+
+.Explore {
+    text-align: center;
+}
+
+.tracks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+    padding-bottom: 15px;
+    padding-left: 20px;
+}
+
+.track {
+    width: 30%;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 5px white solid;
+    border-radius: 50px;
+    margin: auto;
+}
+
+.track img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: navy;
+    text-align: center;
+}
+
+h1,
+h2,
+h3 {
+    color: navy;
+}
+
+footer h2 {
+    color: white;
+    padding: 4px;
+}
+
+footer h2 {
+    font-size: larger;
+}
+
+footer .p1 {
+    color: aliceblue;
+}
+
+footer .p2 {
+    font-size: smaller;
+    color: white;
+    padding-bottom: 10px;
+}
+
+#sec1 h2 {
+    color: aliceblue;
+}
+
+nav a {
+    color: navy;
+    text-decoration: none;
+    font-size: 150%;
+    text-align: center;
+}
+
+nav a:hover {
+    color: purple;
+}
+
+.logo11 p {
+    color: gray;
+    font-size: larger;
+}
+
+.logo11 a {
+    color: rgb(206, 206, 227);
+    text-decoration: none;
+    border: 5px rgb(43, 43, 100) solid;
+    border-radius: 30px;
+    margin: 5px;
+    background-color: rgb(43, 43, 100);
+}
+
+.logo11 a:hover {
+    color: rgb(146, 113, 196);
+}
+
+#sec1 {
+    background-color: rgb(24, 24, 101);
+}
+
+#sec1 p {
+    color: rgb(0, 0, 0);
+}
+
+#sec1 a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border: 10px rgb(43, 43, 100) solid;
+    margin: 10px;
+    border-radius: 30px;
+    background-color: rgb(43, 43, 100);
+}
+
+#sec1 a:hover {
+    color: rgb(146, 113, 196);
+}
+
+#about {
+    
+    background-color: rgb(24, 24, 101);
+}
+
+#about h2 {
+    margin-top :30px;
+    text-align: center;
+    color: aliceblue;
+    padding: 10px;
+}
+
+#about li {
+    color: aliceblue;
+    font-weight: bold;
+}
+
+#about p {
+    color: rgb(199, 191, 191);
+}
+
+.state {
+    background-color: rgb(24, 24, 101);
+    font-weight: bold;
+    padding: 50px;
+    color: rgb(199, 191, 191);
+    text-align: center;
+    font-size: larger;
+}
+
+.state h3 {
+    color: rgb(223, 223, 229);
+}
+
+a {
+    margin-right: 60px;
+}
+
+#a1 {
+    margin-left: 500px;
+}
+ol{
+    padding-bottom:20px;
+}

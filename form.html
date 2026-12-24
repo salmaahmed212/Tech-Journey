@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+
+    <form id="form">
+
+        <h3>Student Registration</h3>
+
+        <!-- Full Name -->
+        <label for="fname">Full Name:</label>
+        <input type="text" id="fname" name="fname" required>
+
+        <br><br>
+
+        <!-- ID -->
+        <label for="studentId">ID:</label>
+        <input type="text" id="studentId" name="studentId" required>
+
+        <br><br>
+
+        <!-- Password -->
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass" required>
+
+        <br>
+
+        <!-- Gender -->
+        <p>Gender:</p>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <br>
+
+        <!-- Academic Level -->
+        <p>Academic Level:</p>
+
+        <input type="radio" name="level" value="1st" id="first">
+        <label for="first">1st Year</label>
+
+        <br>
+
+        <input type="radio" name="level" value="2nd" id="second">
+        <label for="second">2nd Year</label>
+
+        <br>
+
+        <input type="radio" name="level" value="3rd" id="third">
+        <label for="third">3rd Year</label>
+
+        <br>
+
+        <input type="radio" name="level" value="4th" id="fourth">
+        <label for="fourth">4th Year</label>
+
+        <br><br>
+
+        <!-- Message -->
+        <label for="msg">Message:</label>
+        <br>
+        <textarea id="msg" name="msg" rows="4"></textarea>
+
+        <br><br>
+
+        <!-- Terms -->
+        <input type="checkbox" id="cbox" name="terms" required>
+        <label for="cbox">I agree to the terms</label>
+
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit" id="submit">
+        <input type="reset" value="Reset" id="reset">
+
+    </form>
+
+</body>
+</html>

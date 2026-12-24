@@ -1,0 +1,115 @@
+h1{
+font-family: 'Courier New', Courier, monospace;
+font-size: 50px;
+font-weight: bolder;
+text-align: center;
+color:rgb(13, 13,113);
+}
+ul li {
+    display: inline-block;
+    width: 45%;
+    font-size: 18px;
+    list-style: circle;
+    list-style-position: inside;
+}
+.a1{
+   list-style: none;
+    padding: 0;
+}
+.a1 a:link{
+     color:blue;
+}
+.a1 a:visited{
+     color:blueviolet;
+     text-decoration: underline;
+     font-size: 18px;
+} 
+.a1 a:hover{
+     color: aqua;
+     text-decoration: underline;
+     font-size: larger;
+}
+.a1 a:active{
+     color: purple;
+     text-decoration: none;
+}
+#ar1{
+     min-width: none;
+     max-width: 70%;
+     height: 330px;
+     overflow:auto;
+     margin-bottom: 10px;
+}
+#ar2{
+      min-width: none;
+     max-width: 70%;
+     height: 330px;
+     overflow:auto;
+     margin-bottom: 10px;
+}
+#ar3{
+     min-width: none;
+     max-width: 70%;
+     height: 310px;
+     overflow:auto;
+     margin-bottom: 10px;
+}
+#im1{
+     border: 3px white solid;
+     border-radius: 10px;
+     float: left;
+     height: 300px;
+     margin-right: 25px;
+     margin-bottom: 15px;
+}
+#im2{
+     border: 3px white solid;
+     border-radius: 10px;
+     float: left;
+     height: 300px;
+      margin-right: 25px;
+     margin-bottom: 15px;
+} 
+#im3{
+     border: 3px white solid;
+     border-radius: 10px;
+     float: left;
+     height: 300px;
+      margin-right: 25px;
+     margin-bottom: 15px;
+}
+body{
+     background-color: rgb(245, 237, 237);
+     border: 5px navy solid;
+     border-radius: 20px;
+     width: 85%;
+     padding: 0 50px ;
+     margin: auto;
+     box-shadow: 3px 3px 3px 3px gray ;
+}
+table {
+    border-collapse: collapse;
+    background-color: white;
+    margin: 20px auto;
+    text-align: center;
+}
+th {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+}
+td {
+    padding: 10px;
+}
+ h2 {
+    color:rgb(13, 13,113);
+    text-align: center;
+    margin-bottom: 15px;
+}
+ h3 {
+    color:rgb(13, 13,113);
+    margin-bottom: 15px;
+}
+p {
+    font-size: 18px;
+}
